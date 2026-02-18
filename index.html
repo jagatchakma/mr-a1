@@ -32,44 +32,99 @@
   </head>
   <body>
     <header class="w-[1200px] mx-auto">
-      <nav class="flex justify-between">
-        <div><h3>SwiftCart</h3></div>
+      <nav class="flex justify-between py-3">
         <div>
-          <ul class="flex gap-2">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Products</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
+          <h3 class="text-2xl font-bold primary-color-text">SwiftCart</h3>
+        </div>
+        <div>
+          <ul class="flex gap-4 nav-list-item">
+            <li class="active-button"><a href="#home">Home</a></li>
+            <li><a href="/products_page/products.html">Products</a></li>
+            <li><a href="/about_page/about.html">About</a></li>
+            <li><a href="/contact_page/contact.html">Contact</a></li>
           </ul>
         </div>
-        <div>A</div>
+        <div><i class="fa-solid fa-cart-plus"></i></div>
       </nav>
     </header>
     <main>
       <section class="hero_section">
         <div class="w-[1200px] mx-auto">
-          <h2>Best Collection For You</h2>
-          <p>
-            Discover the latest trends in fashion, electronics and more. Shop
-            with confidence and style at SwiftCart
-          </p>
-          <button>Shop now</button>
+          <div
+            class="h-screen flex flex-col justify-center text-start text-white"
+          >
+            <h2 class="text-5xl font-bold">Best Collection For You</h2>
+            <p class="py-3">
+              Discover the latest trends in fashion, electronics and more. Shop
+              with confidence and style at SwiftCart
+            </p>
+            <p>
+              <button
+                class="btn primary-color-bg text-white px-5 py-3 rounded-xl"
+              >
+                Shop now
+              </button>
+            </p>
+          </div>
         </div>
       </section>
-      <section class="feser_section bg-gray[300]">
+      <section class="feser_section py-16 bg-gray-100">
         <div class="w-[1200px] mx-auto">
           <div class="text-center">
-            <h2>Why Choose Us</h2>
-            <p>
+            <h2 class="text-3xl font-bold">Why Choose Us</h2>
+            <p class="text-gray-500">
               We provide the best shopping experience with top-notch services
             </p>
           </div>
-          <div>
+          <div class="pt-10 relative flex gap-4">
             <!-- feser card -->
-            <div>
-              <img src="" alt="A" />
-              <h3>Title</h3>
-              <p>
+            <div class="bg-white p-6 rounded-md relative">
+              <div
+                class="p-3 bg-purple-50 border border-white rounded-md absolute top-[-15%] left-5"
+              >
+                <i class="fa-solid fa-car-on fa-2x text-purple-800"></i>
+              </div>
+              <h3 class="text-xl font-bold my-3">Fast Delivery</h3>
+              <p class="text-gray-500">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Reprehenderit earum eum quia.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-md relative">
+              <div
+                class="p-3 bg-purple-50 border border-white rounded-md absolute top-[-15%] left-5"
+              >
+                <i class="fa-solid fa-car-on fa-2x text-purple-800"></i>
+              </div>
+              <h3 class="text-xl font-bold my-3">Fast Delivery</h3>
+              <p class="text-gray-500">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Reprehenderit earum eum quia.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-md relative">
+              <div
+                class="p-3 bg-purple-50 border border-white rounded-md absolute top-[-15%] left-5"
+              >
+                <i class="fa-solid fa-car-on fa-2x text-purple-800"></i>
+              </div>
+              <h3 class="text-xl font-bold my-3">Fast Delivery</h3>
+              <p class="text-gray-500">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Reprehenderit earum eum quia.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-md relative">
+              <div
+                class="p-3 bg-purple-50 border border-white rounded-md absolute top-[-15%] left-5"
+              >
+                <i class="fa-solid fa-car-on fa-2x text-purple-800"></i>
+              </div>
+              <h3 class="text-xl font-bold my-3">Fast Delivery</h3>
+              <p class="text-gray-500">
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 Reprehenderit earum eum quia.
               </p>
@@ -79,21 +134,91 @@
         </div>
       </section>
       <section>
-        <div class="w-[1200px] mx-auto">
-          <h2>Trending Now</h2>
-          <div>
+        <div class="w-[1200px] mx-auto my-12">
+          <h2 class="text-2xl font-bold mb-6">Trending Now</h2>
+          <div class="flex justify-between gap-4">
             <!-- card -->
-            <div>
-              <img src="" alt="A" />
-              <div class="flex space-between">
-                <p>Type</p>
-                <p>* 4.4 (500)</p>
+            <div class="border border-gray-200">
+              <img
+                class="p-2 bg-gray-200"
+                height="150"
+               
+                src="assats/pp.png"
+                alt="A"
+              />
+              <div class="p-3">
+                <div class="flex items-center justify-between my-2">
+                  <p
+                    class="bg-purple-100 rounded-md px-3 py-1 font-bold text-purple-500"
+                  >
+                    Type
+                  </p>
+                  <p>
+                    <i class="fa-solid fa-star text-yellow-500"></i> 4.4 (500)
+                  </p>
+                </div>
+                <h3 class="font-bold">Product Title</h3>
+                <h3 class="font-bold text-xl">$1099.50</h3>
+                <div class="flex gap-4 mt-3">
+                  <button class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"><i class="fa-regular fa-eye"></i><span>Details</span></button>
+                  <button class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"><i class="fa-solid fa-cart-plus"></i><span>Add</span></button>
+                </div>
               </div>
-              <h3>Product Title</h3>
-              <h3>$1099.50</h3>
-              <div class="flex">
-                <button class="flex flex-1">Details</button>
-                <button class="flex flex-1">Add</button>
+            </div>
+
+            <div class="border border-gray-200">
+              <img
+                class="p-2 bg-gray-200"
+                height="150"
+               
+                src="assats/pp.png"
+                alt="A"
+              />
+              <div class="p-3">
+                <div class="flex items-center justify-between my-2">
+                  <p
+                    class="bg-purple-100 rounded-md px-3 py-1 font-bold text-purple-500"
+                  >
+                    Type
+                  </p>
+                  <p>
+                    <i class="fa-solid fa-star text-yellow-500"></i> 4.4 (500)
+                  </p>
+                </div>
+                <h3 class="font-bold">Product Title</h3>
+                <h3 class="font-bold text-xl">$1099.50</h3>
+                <div class="flex gap-4 mt-3">
+                  <button class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"><i class="fa-regular fa-eye"></i><span>Details</span></button>
+                  <button class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"><i class="fa-solid fa-cart-plus"></i><span>Add</span></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="border border-gray-200">
+              <img
+                class="p-2 bg-gray-200"
+                height="150"
+               
+                src="assats/pp.png"
+                alt="A"
+              />
+              <div class="p-3">
+                <div class="flex items-center justify-between my-2">
+                  <p
+                    class="bg-purple-100 rounded-md px-3 py-1 font-bold text-purple-500"
+                  >
+                    Type
+                  </p>
+                  <p>
+                    <i class="fa-solid fa-star text-yellow-500"></i> 4.4 (500)
+                  </p>
+                </div>
+                <h3 class="font-bold">Product Title</h3>
+                <h3 class="font-bold text-xl">$1099.50</h3>
+                <div class="flex gap-4 mt-3">
+                  <button class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"><i class="fa-regular fa-eye"></i><span>Details</span></button>
+                  <button class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"><i class="fa-solid fa-cart-plus"></i><span>Add</span></button>
+                </div>
               </div>
             </div>
             <!--  -->
@@ -101,18 +226,18 @@
         </div>
       </section>
     </main>
-    <footer>
-      <div class="w-[1200px] mx-auto">
-        <div>
-          <div>
-            <h3>SwiftCart</h3>
+    <footer class="bg-[#1E2939] text-gray-400">
+      <div class="w-[1200px] mx-auto py-18">
+        <div class="flex pb-8">
+          <div class="flex-1">
+            <h3 class="text-xl font-bold primary-color-text">SwiftCart</h3>
             <p>
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde non
               amet mollitia?
             </p>
           </div>
-          <div>
-            <p class="">Quick Links</p>
+          <div class="flex-1">
+            <p class="uppercase">Quick Links</p>
             <ul class="flex flex-col gap-2">
               <li><a href="#">Home</a></li>
               <li><a href="#">Products</a></li>
@@ -120,8 +245,8 @@
               <li><a href="#">Contact</a></li>
             </ul>
           </div>
-          <div>
-            <p>Support</p>
+          <div class="flex-1">
+            <p class="uppercase">Support</p>
             <ul class="flex flex-col gap-2">
               <li><a href="#">FAQ</a></li>
               <li><a href="#">Shipping</a></li>
@@ -129,24 +254,36 @@
               <li><a href="#">Pricacy Policy</a></li>
             </ul>
           </div>
-          <div>
-            <p>Subscribe to out newsletter</p>
+          <div class="flex-1">
+            <p class="uppercase">Subscribe to out newsletter</p>
             <p>
               Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet,
               obcaecati.
             </p>
-            <div class="flex">
-              <input class="flex-1" type="email" name="email" id="" />
-              <button>Subscribe</button>
+            <div class="flex gap-2 my-2">
+              <input
+                class="bg-white rounded-md p-2"
+                type="email"
+                name="email"
+                id=""
+                placeholder="Enter your email"
+              />
+              <button
+                class="primary-color-bg py-2 px-3 rounded-md font-bold text-white"
+              >
+                Subscribe
+              </button>
             </div>
           </div>
         </div>
-        <div class="flex justify-between">
+
+        <div class="flex justify-between pt-8 border-t border-gray-500">
           <p>@ 2025 SwiftCart, inc. All rights reserved.</p>
           <div class="flex flex-row gap-2">
-            <!-- icon -->
-            <!-- icon -->
-            aa
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-facebook"></i>
           </div>
         </div>
       </div>
@@ -154,3 +291,13 @@
     <script src="script.js"></script>
   </body>
 </html>
+
+<!-- <div class="flex justify-between">
+          <p>@ 2025 SwiftCart, inc. All rights reserved.</p>
+          <div class="flex flex-row gap-2">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-facebook"></i>
+          </div>
+        </div> -->

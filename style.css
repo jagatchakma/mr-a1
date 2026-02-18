@@ -1,0 +1,33 @@
+.primary-color-bg {
+  background-color: #4f39f6;
+}
+.primary-color-text {
+  color: #4f39f6;
+}
+
+.nav-list-item li :hover {
+  background-color: #4f39f6;
+  padding: 8px 10px 8px 10px;
+  border-radius: 5px;
+  color: white;
+}
+
+.active-button{
+    color: #4f39f6;
+    font-weight: bold;
+}
+
+/* hero */
+
+.hero_section{
+  background: linear-gradient(to left, rgba(255, 255, 255, 0) 10%,
+            rgb(58, 52, 52)), url(/assats/banner-image.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh; /* Example: use 100vh for full viewport height */
+  width: 100%;
+
+  /* filter: blur(8px); /* Adjust the pixel value for the desired blur intensity */
+    /* opacity: 0.8;  */ 
+}
