@@ -1,48 +1,148 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>All products</title>
 
-    <!-- font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Habibi&display=swap"
-      rel="stylesheet"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All products</title>
 
-    <!-- font awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Habibi&display=swap" rel="stylesheet" />
 
-    <!-- tailwind -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <link rel="stylesheet" href="product.css">
+  <!-- tailwind & daisyui -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-  </head>
-  <body>
-    <header class="w-[1200px] mx-auto">
-      <nav class="flex justify-between">
-        <div><h3>SwiftCart</h3></div>
-        <div>
-          <ul class="flex gap-2">
-            <li><a href="/index.html">Home</a></li>
-            <li><a href="/products_page/products.html">Products</a></li>
-            <li><a href="/about_page/about.html">About</a></li>
-            <li><a href="/contact_page/contact.html">Contact</a></li>
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="product.css" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <header class="px-4 xl:px-0 max-w-7xl mx-auto">
+    <nav class="flex justify-between py-3">
+      <div>
+        <h3 class="text-2xl font-bold primary-color-text">SwiftCart</h3>
+      </div>
+      <div class="hidden md:block">
+        <ul class="flex gap-4 nav-list-item">
+          <li class=""><a href="../index.html">Home</a></li>
+          <li class="active-button">
+            <a href="/products_page/products.html">Products</a>
+          </li>
+          <li><a href="/about_page/about.html">About</a></li>
+          <li><a href="/contact_page/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <i class="fa-solid fa-cart-plus"></i>
+        <div class="navbar-start md:hidden">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+              </svg>
+            </div>
+            <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+              <li class=""><a href="../index.html">Home</a></li>
+              <li class="active-button">
+                <a href="/products_page/products.html">Products</a>
+              </li>
+              <li><a href="/about_page/about.html">About</a></li>
+              <li><a href="/contact_page/contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <hr class="border border-gray-200" />
+  <main>
+    <section class="my-16 ">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="font-bold text-3xl text-center">Our Product</h2>
+        <div id="clist" class="flex gap-4 justify-center my-4">
+          <!-- js content -->
+
+        </div>
+        <!-- <div id="loader" class="text-center hidden py-10">
+            <span class="loading loading-spinner loading-xl"></span>
+          </div> -->
+        <div id="loader" class="hidden flex justify-center items-center py-10">
+          <div class="w-10 h-10 border-4 border-gray-300 border-t-blue-500 rounded-full animate-spin"></div>
+        </div>
+
+        <div id="containerBox" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- js contant -->
+        </div>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#1E2939] text-gray-400">
+    <div class="max-w-7xl mx-auto py-18 px-4">
+      <div class="grid grid-col-1 gap-4 md:grid-cols-2 lg:grid-cols-4 pb-8">
+        <div class="flex-1">
+          <h3 class="text-xl font-bold primary-color-text">SwiftCart</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde non
+            amet mollitia?
+          </p>
+        </div>
+        <div class="flex-1">
+          <p class="uppercase">Quick Links</p>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
           </ul>
         </div>
-        <div>A</div>
-      </nav>
-    </header>
-    <h1>all products showing</h1>
-  </body>
+        <div class="flex-1">
+          <p class="uppercase">Support</p>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Pricacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="flex-1">
+          <p class="uppercase">Subscribe to out newsletter</p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet,
+            obcaecati.
+          </p>
+          <div class="flex flex-col gap-2 my-2">
+            <input class="bg-white rounded-md p-2" type="email" name="email" id="" placeholder="Enter your email" />
+            <button class="primary-color-bg py-2 px-3 rounded-md font-bold text-white">
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col-reverse gap-4 justify-between pt-8 border-t border-gray-500">
+        <p>@ 2025 SwiftCart, inc. All rights reserved.</p>
+        <div class="flex flex-row gap-2">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-facebook"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="product.js"></script>
+</body>
+
 </html>

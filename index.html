@@ -22,21 +22,25 @@
       referrerpolicy="no-referrer"
     />
 
-    <!-- tailwind -->
+    <!-- tailwind & daisyui -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <!-- stylesheet -->
     <link rel="stylesheet" href="style.css" />
 
-    <!-- script -->
   </head>
   <body>
-    <header class="w-[1200px] mx-auto">
+    <header class="px-4 max-w-7xl mx-auto">
       <nav class="flex justify-between py-3">
         <div>
           <h3 class="text-2xl font-bold primary-color-text">SwiftCart</h3>
         </div>
-        <div>
+        <div class="hidden md:block">
           <ul class="flex gap-4 nav-list-item">
             <li class="active-button"><a href="#home">Home</a></li>
             <li><a href="/products_page/products.html">Products</a></li>
@@ -44,12 +48,43 @@
             <li><a href="/contact_page/contact.html">Contact</a></li>
           </ul>
         </div>
-        <div><i class="fa-solid fa-cart-plus"></i></div>
+        <div>
+          <i class="fa-solid fa-cart-plus"></i>
+          <div class="navbar-start md:hidden">
+            <div class="dropdown">
+              <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 6h16M4 12h16M4 18h7"
+                  />
+                </svg>
+              </div>
+              <ul
+                tabindex="-1"
+                class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+              >
+                <li class="active-button"><a href="#home">Home</a></li>
+                <li><a href="/products_page/products.html">Products</a></li>
+                <li><a href="/about_page/about.html">About</a></li>
+                <li><a href="/contact_page/contact.html">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </nav>
     </header>
     <main>
       <section class="hero_section">
-        <div class="w-[1200px] mx-auto">
+        <div class="max-w-7xl mx-auto px-4">
           <div
             class="h-screen flex flex-col justify-center text-start text-white"
           >
@@ -69,14 +104,14 @@
         </div>
       </section>
       <section class="feser_section py-16 bg-gray-100">
-        <div class="w-[1200px] mx-auto">
+        <div class="px-4 ">
           <div class="text-center">
             <h2 class="text-3xl font-bold">Why Choose Us</h2>
             <p class="text-gray-500">
               We provide the best shopping experience with top-notch services
             </p>
           </div>
-          <div class="pt-10 relative flex gap-4">
+          <div class="pt-10 relative grid gap-7 md:grid-cols-2 lg:grid-cols-4 xl:max-w-7xl mx-auto">
             <!-- feser card -->
             <div class="bg-white p-6 rounded-md relative">
               <div
@@ -134,15 +169,14 @@
         </div>
       </section>
       <section>
-        <div class="w-[1200px] mx-auto my-12">
+        <div class=" my-12 px-4 max-w-7xl mx-auto">
           <h2 class="text-2xl font-bold mb-6">Trending Now</h2>
-          <div class="flex justify-between gap-4">
+          <div class="flex flex-col md:flex-row justify-between gap-4 ">
             <!-- card -->
             <div class="border border-gray-200">
               <img
-                class="p-2 bg-gray-200"
+                class="p-2 bg-gray-200 mx-auto"
                 height="150"
-               
                 src="assats/pp.png"
                 alt="A"
               />
@@ -160,17 +194,24 @@
                 <h3 class="font-bold">Product Title</h3>
                 <h3 class="font-bold text-xl">$1099.50</h3>
                 <div class="flex gap-4 mt-3">
-                  <button class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"><i class="fa-regular fa-eye"></i><span>Details</span></button>
-                  <button class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"><i class="fa-solid fa-cart-plus"></i><span>Add</span></button>
+                  <button
+                    class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"
+                  >
+                    <i class="fa-regular fa-eye"></i><span>Details</span>
+                  </button>
+                  <button
+                    class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"
+                  >
+                    <i class="fa-solid fa-cart-plus"></i><span>Add</span>
+                  </button>
                 </div>
               </div>
             </div>
 
             <div class="border border-gray-200">
               <img
-                class="p-2 bg-gray-200"
+                class="p-2 bg-gray-200 mx-auto"
                 height="150"
-               
                 src="assats/pp.png"
                 alt="A"
               />
@@ -188,17 +229,24 @@
                 <h3 class="font-bold">Product Title</h3>
                 <h3 class="font-bold text-xl">$1099.50</h3>
                 <div class="flex gap-4 mt-3">
-                  <button class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"><i class="fa-regular fa-eye"></i><span>Details</span></button>
-                  <button class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"><i class="fa-solid fa-cart-plus"></i><span>Add</span></button>
+                  <button
+                    class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"
+                  >
+                    <i class="fa-regular fa-eye"></i><span>Details</span>
+                  </button>
+                  <button
+                    class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"
+                  >
+                    <i class="fa-solid fa-cart-plus"></i><span>Add</span>
+                  </button>
                 </div>
               </div>
             </div>
 
             <div class="border border-gray-200">
               <img
-                class="p-2 bg-gray-200"
+                class="p-2 bg-gray-200 mx-auto"
                 height="150"
-               
                 src="assats/pp.png"
                 alt="A"
               />
@@ -216,8 +264,16 @@
                 <h3 class="font-bold">Product Title</h3>
                 <h3 class="font-bold text-xl">$1099.50</h3>
                 <div class="flex gap-4 mt-3">
-                  <button class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"><i class="fa-regular fa-eye"></i><span>Details</span></button>
-                  <button class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"><i class="fa-solid fa-cart-plus"></i><span>Add</span></button>
+                  <button
+                    class="flex flex-1 border border-gray-200 rounded-md py-2 flex justify-center items-center gap-2"
+                  >
+                    <i class="fa-regular fa-eye"></i><span>Details</span>
+                  </button>
+                  <button
+                    class="flex flex-1 primary-color-bg rounded-md text-white py-2 flex justify-center items-center gap-2"
+                  >
+                    <i class="fa-solid fa-cart-plus"></i><span>Add</span>
+                  </button>
                 </div>
               </div>
             </div>
@@ -227,8 +283,8 @@
       </section>
     </main>
     <footer class="bg-[#1E2939] text-gray-400">
-      <div class="w-[1200px] mx-auto py-18">
-        <div class="flex pb-8">
+      <div class="max-w-7xl mx-auto py-18 px-4">
+        <div class="grid grid-col-1 gap-4 md:grid-cols-2 lg:grid-cols-4 pb-8">
           <div class="flex-1">
             <h3 class="text-xl font-bold primary-color-text">SwiftCart</h3>
             <p>
@@ -260,7 +316,7 @@
               Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet,
               obcaecati.
             </p>
-            <div class="flex gap-2 my-2">
+            <div class="flex flex-col gap-2 my-2">
               <input
                 class="bg-white rounded-md p-2"
                 type="email"
@@ -277,7 +333,7 @@
           </div>
         </div>
 
-        <div class="flex justify-between pt-8 border-t border-gray-500">
+        <div class="flex flex-col-reverse gap-4 justify-between pt-8 border-t border-gray-500">
           <p>@ 2025 SwiftCart, inc. All rights reserved.</p>
           <div class="flex flex-row gap-2">
             <i class="fa-brands fa-facebook"></i>
